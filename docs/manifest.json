@@ -1,0 +1,9 @@
+{
+  "name": "C9 SKYBREAKER — Event Booth Reflex Arcade",
+  "short_name": "C9 SKYBREAKER",
+  "description": "Offline-ready 75-second pro-gamer flick, tracking & clutch reflex mini-game for Cloud9 event booths.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#040914",
+  "theme_color": "#00aeef"
+}
