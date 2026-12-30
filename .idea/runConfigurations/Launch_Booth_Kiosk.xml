@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Launch Offline Booth Kiosk Server" type="PythonConfigurationType" factoryName="Python">
+    <module name="c9-skybreaker-booth" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tools/booth_kiosk_server.py" />
+    <option name="PARAMETERS" value="--port 8090 --open" />
+    <method v="2" />
+  </configuration>
+</component>
