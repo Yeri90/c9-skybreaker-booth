@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Verify Offline Booth &amp; IP Tests" type="PythonConfigurationType" factoryName="Python">
+    <module name="c9-skybreaker-booth" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="SCRIPT_NAME" value="unittest" />
+    <option name="PARAMETERS" value="discover -s tests -v" />
+    <option name="MODULE_MODE" value="true" />
+    <method v="2" />
+  </configuration>
+</component>
